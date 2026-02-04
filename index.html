@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Household Budget Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>🏠 Household Budget Tracker</h1>
+        <p class="subtitle">Track your shopping items and see your total in real-time! (Kenya Shillings)</p>
+        
+        <div class="main-content">
+            
+            <div class="items-section">
+
+                <!-- Header Row -->
+                <div class="item-row header-row">
+                    <div class="item-number">#</div>
+                    <div class="item-header">Item Name</div>
+                    <div class="price-header">Price (KSh)</div>
+                </div>
+
+                <!-- Items Inserted Here -->
+                <div id="itemsSection"></div>
+
+            </div>
+            
+            <div class="summary-section">
+                <div class="total-box">
+                    <div class="total-label">Total Cost</div>
+                    <div class="total-amount" id="totalAmount">KSh 0.00</div>
+                </div>
+                
+                <div class="stats-box">
+                    <div class="stat-item">
+                        <span>Items Added:</span>
+                        <span class="stat-value" id="itemCount">0</span>
+                    </div>
+                    <div class="stat-item">
+                        <span>Average Price:</span>
+                        <span class="stat-value" id="avgPrice">KSh 0.00</span>
+                    </div>
+                    <div class="stat-item">
+                        <span>Highest Item:</span>
+                        <span class="stat-value" id="maxPrice">KSh 0.00</span>
+                    </div>
+                </div>
+                
+                <button class="clear-button" onclick="clearAll()">Clear All Items</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
